@@ -14,7 +14,6 @@
 - 🔭 I’m currently working on **Flutter apps & UI/UX designs**
 - 🌱 I’m learning **Rust & Machine Learning**
 - 💬 Ask me about **Flutter, Competitive Programming, and UI/UX**
-- ⚡ Fun fact: I solve problems faster than I find where my coffee is ☕  
 
 ---
 
