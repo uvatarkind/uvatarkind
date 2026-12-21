@@ -19,8 +19,8 @@
 
 ## About me
 
-- 🤖 I work on **LLM applications, RAG and classical ML**, and I care about measured results more than impressive-sounding ones
-- 📱 I build **Flutter apps that put AI in users' hands**, like speech-to-text and translation in Ethiopian languages
+- 🤖 I work on **LLM applications, RAG and classical ML**,
+- 📱 I build **Flutter apps that put AI in users' hands**, 
 - 🎓 Trained through **10 Academy's AI Mastery program (KAIM 5)** and **A2SV** (800+ hours of algorithms training)
 - ⛓️ I build on **blockchain with Rust and Soroban** on the Stellar network, and mentor students in it
 - 🧩 Competitive programmer: 500+ problems solved on [Codeforces](https://codeforces.com/profile/uvatar) and [LeetCode](https://www.leetcode.com/uvatar)
